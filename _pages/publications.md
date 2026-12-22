@@ -32,14 +32,19 @@ You can find my full list of publications on my [`Google Scholar profile.`](http
 
 \* denotes equal contribution
 
-<h3 style="color: #6a6a6a; font-size: 22px;">Preprints</h3>
+<!--<h3 style="color: #6a6a6a; font-size: 22px;">Preprints</h3>
 
 **Neural reconstruction of an event’s prior temporal context**\
 **Zou F,** Hutchinson JB\* & Kuhl BA\*  \
 *Nature Communications, In Press*\
-<a href='https://doi.org/10.1101/2025.08.05.668710' class='btn btn--success'>HTML</a>
+<a href='https://doi.org/10.1101/2025.08.05.668710' class='btn btn--success'>HTML</a>-->
 
 <h3 style="color: #6a6a6a; font-size: 22px;">Peer-reviewed</h3>
+
+**Neural reconstruction of an event’s prior temporal context**\
+**Zou F,** Hutchinson JB\* & Kuhl BA\*  \
+*Nature Communications, 2026*\
+<a href='https://doi.org/10.1038/s41467-026-81121-3' class='btn btn--success'>HTML</a>
 
 **Benefits of spaced learning are predicted by the re-encoding of past experience in ventromedial prefrontal cortex**\
 **Zou F,** Kuhl BA, DuBrow S\* & Hutchinson JB\*\
